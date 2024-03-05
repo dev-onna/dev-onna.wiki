@@ -1,3 +1,4 @@
+
 // Wait for the window to load
 window.onload = function() {
     // Define the greeting message
