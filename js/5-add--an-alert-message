@@ -9,5 +9,5 @@ window.onload = function() {
     document.getElementById("greeting").innerHTML = greetingMessage;
 
     // Show an alert with the greeting message
-    alert(greetingMessage);
+    alert(hello welcome to our conflict page);
 };
